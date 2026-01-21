@@ -1,0 +1,28 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+.DS_Store
+
+# Android
+*.apk
+*.ap_
+*.aab
+*.aar
+build/
+.gradle/
+captures/
+.idea/
+*.iml
+local.properties
+
+# IDE files
+.vscode/
+
+# Temporary files
+gradle-dist/
+*.zip
