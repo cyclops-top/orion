@@ -1,0 +1,20 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/orion-pc/orion-pc
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+/build/
+/captures/
+.gradle/
+local.properties
