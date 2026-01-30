@@ -1,3 +1,3 @@
-module orion-pc
+module github.com/stc-orion/orion/orion-pc
 
-go 1.24.3
+go 1.22.2
