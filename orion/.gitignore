@@ -1,0 +1,32 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*_test
+vendor/
+*.log
+*.prof
+
+# Android
+build/
+.gradle/
+local.properties
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.iml
+.idea/
+captures/
+gen/
+.cxx/
+*.keystore
+*.jks
+*.jar
+google-services.json
+local.properties
