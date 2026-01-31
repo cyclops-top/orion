@@ -1,0 +1,14 @@
+# Go
+bin/
+vendor/
+wire_gen.go
+
+# Android
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+
+# OS
+.DS_Store
